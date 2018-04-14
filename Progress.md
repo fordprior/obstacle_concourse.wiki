@@ -1,7 +1,7 @@
-Welcome to the obstacle_concourse wiki!
+Welcome to the obstacle_concourse wiki! This will show you how I went about this project.
 
 # progress
-an outline to keep me sane
+this is where I keep notes on stuff that worked
 
 ## phase 1: get BOSH working on my windows 7 OS
 1. ...and get this error:
